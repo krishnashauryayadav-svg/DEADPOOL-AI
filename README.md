@@ -38,7 +38,7 @@ Save the following clean, consolidated execution script in your repository:
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig, pipeline
 
-** YOUR HUGGINFFACE TOKEN IS REQUIRED 
+#** YOUR HUGGINFFACE TOKEN IS REQUIRED 
 from huggingface_hub import notebook_login
 notebook_login()
 
